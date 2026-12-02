@@ -1,0 +1,92 @@
+/* ==========================================================================
+   Knappen's Yarn Shop – color scheme
+   Inspired by Knappen, a tuxedo cat: black coat, white chest, yellow-green
+   eyes and a pink nose, paired with soft sage greens.
+
+   Layer 1: raw palette (never use directly in components if a semantic
+            token exists).
+   Layer 2: semantic tokens (use these in components).
+   Light mode only in this version.
+   ========================================================================== */
+
+:root {
+  /* ---- Tuxedo neutrals (coat & chest) ---------------------------------- */
+  --tux-black: #1c1a19;      /* coat, warm near-black */
+  --tux-charcoal: #2e2b29;   /* coat in shadow */
+  --tux-slate: #5b5651;      /* muted text */
+  --tux-stone: #8f8880;      /* disabled, placeholder */
+  --tux-linen: #e8e1d6;      /* chest fur in shade, borders */
+  --tux-cream: #f6f2eb;      /* chest fur, page background */
+  --tux-white: #fdfcf9;      /* whiskers, card surfaces */
+
+  /* ---- Sage greens (main brand color) ---------------------------------- */
+  --sage-50: #f2f6f1;
+  --sage-100: #e2ebe0;
+  --sage-200: #c7d8c4;
+  --sage-300: #a7c1a3;
+  --sage-400: #86a581;
+  --sage-500: #688a63;
+  --sage-600: #52704e;
+  --sage-700: #42593f;
+  --sage-800: #334532;
+  --sage-900: #253225;
+
+  /* ---- Accents from the face ------------------------------------------- */
+  --eye-200: #ebe6a8;        /* light eye glow */
+  --eye-400: #cdc55e;        /* yellow-green eyes */
+  --eye-700: #6b6524;        /* readable eye tone for text/icons */
+  --nose-200: #f3d6d0;       /* light nose pink */
+  --nose-400: #d9978a;       /* pink nose */
+  --nose-700: #8e4236;       /* readable nose tone for sale/alerts */
+
+}
+
+/* ---- Semantic tokens: light theme (default) ---------------------------- */
+
+:root {
+  --color-bg: var(--tux-cream);
+  --color-surface: var(--tux-white);
+  --color-surface-alt: var(--sage-50);
+  --color-border: var(--tux-linen);
+  --color-border-strong: var(--sage-500); /* inputs & controls, >= 3:1 */
+
+  --color-text: var(--tux-black);
+  --color-text-muted: var(--tux-slate);
+  --color-text-disabled: var(--tux-stone);
+  --color-heading: var(--sage-900);
+  --color-link: var(--sage-700);
+  --color-link-hover: var(--sage-900);
+
+  --color-primary: var(--sage-600);
+  --color-primary-hover: var(--sage-700);
+  --color-on-primary: var(--tux-white);
+  --color-primary-soft: var(--sage-100);
+  --color-on-primary-soft: var(--sage-800);
+
+  --color-secondary: var(--tux-black);
+  --color-secondary-hover: var(--tux-charcoal);
+  --color-on-secondary: var(--tux-white);
+
+  --color-accent: var(--eye-400);
+  --color-on-accent: var(--tux-black);
+  --color-accent-soft: var(--eye-200);
+  --color-on-accent-soft: var(--tux-black);
+
+  --color-sale: var(--nose-700);
+  --color-on-sale: var(--tux-white);
+  --color-sale-soft: var(--nose-200);
+  --color-on-sale-soft: var(--nose-700);
+
+  --color-success: var(--sage-700);
+  --color-warning: var(--eye-700);
+  --color-error: var(--nose-700);
+
+  --color-header-bg: var(--tux-black);
+  --color-on-header: var(--tux-cream);
+  --color-footer-bg: var(--tux-charcoal);
+  --color-on-footer: var(--tux-linen);
+
+  --color-focus-ring: var(--sage-500);
+  --shadow-color: rgb(28 26 25 / 0.12);
+}
+

@@ -1,0 +1,11 @@
+/* Sticky footer: the main area grows so the footer stays at the bottom. */
+.layout {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+
+.layout-main {
+  flex: 1;
+}
