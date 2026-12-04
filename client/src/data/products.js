@@ -46,6 +46,20 @@ export const products = [
     description: "Merceriserad bomull med en fin lyster. Perfekt för virkade detaljer.",
     image: yarnBall,
   },
+  {
+    id: "cotton-leksak",
+    category: "cotton",
+    brand: "Purrfect Yarns",
+    name: "Snabba Bollar",
+    color: "Nepeta-blå",
+    fiber: "100% merceriserad bomull",
+    weightGrams: 50,
+    lengthMeters: 170,
+    needleSize: "2,5–3 mm",
+    price: 19,
+    description: "Extra tufft bomullsgarn för lekfulla projekt.",
+    image: yarnBall,
+  },
 
   // ---- Wool --------------------------------------------------------------
   {
