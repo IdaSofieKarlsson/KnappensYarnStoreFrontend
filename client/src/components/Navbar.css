@@ -35,7 +35,9 @@
   gap: 0.25rem;
 }
 
-.navbar-links a {
+.navbar-links a,
+/* CHANGED (login, step 5): the "Logga ut" button gets the same look as the links. */
+.navbar-logout {
   display: inline-flex;
   align-items: center;
   gap: 0.4rem;
@@ -47,7 +49,9 @@
   text-decoration: none;
 }
 
-.navbar-links a:hover {
+.navbar-links a:hover,
+/* CHANGED (login, step 5): same hover effect for the "Logga ut" button. */
+.navbar-logout:hover {
   background: var(--tux-charcoal);
   color: var(--color-on-header);
 }
@@ -68,4 +72,14 @@
   font-weight: 700;
   text-align: center;
   line-height: 1.5rem;
+}
+
+/* CHANGED (login, step 5): reset the browser's default button look
+   (gray background, border, own font) so "Logga ut" matches the links. */
+.navbar-logout {
+  border: 0;
+  background: transparent;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
 }

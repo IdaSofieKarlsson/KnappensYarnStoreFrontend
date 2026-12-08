@@ -1,0 +1,66 @@
+/* ---------------------------------------------------------------------------
+   Shared styles for the auth forms (RegisterForm now, LoginForm in step 3).
+   Both forms use the same class names, so they look the same and we only
+   need one CSS file. Colors come from the variables in styles/colors.css.
+   ------------------------------------------------------------------------- */
+
+/* The form is a vertical stack: field, field, message, button. */
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* One label + input pair, label above the input. */
+.auth-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.auth-field label {
+  font-weight: 700;
+}
+
+.auth-field input {
+  min-height: 44px; /* big enough to tap comfortably on a phone */
+  padding: 0.5rem 0.9rem;
+  border: 1.5px solid var(--color-border-strong);
+  border-radius: 12px;
+  background: var(--color-surface);
+  color: var(--color-text);
+  font: inherit;
+}
+
+.auth-field input:focus-visible {
+  border-color: var(--color-primary);
+}
+
+/* Error and success messages share the base look, only the colors differ. */
+.auth-message {
+  margin: 0;
+  padding: 0.6rem 0.9rem;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+.auth-message-error {
+  background: var(--color-sale-soft);
+  color: var(--color-error);
+}
+
+.auth-message-success {
+  background: var(--color-primary-soft);
+  color: var(--color-success);
+}
+
+/* The submit button sits on its own row; full width on small screens. */
+.auth-submit {
+  align-self: flex-start;
+}
+
+@media (max-width: 480px) {
+  .auth-submit {
+    align-self: stretch;
+  }
+}
